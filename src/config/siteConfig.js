@@ -6,7 +6,7 @@ import { originSuffix } from '../composables/useOrigin.js'
 export const siteConfig = reactive({
   brand: {
     officeName: 'Benedito R. Dias',
-    shortName: 'Benedito Dias',
+    shortName: 'Benedito R. Dias',
     professionalName: 'Benedito Ribeiro Dias',
     oab: 'OAB/SP 544.279',
     logo: '/LogoPng06.png', 
