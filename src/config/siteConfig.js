@@ -5,8 +5,8 @@ import { originSuffix } from '../composables/useOrigin.js'
 
 export const siteConfig = reactive({
   brand: {
-    officeName: 'Benedito Ribeiro Dias Advocacia',
-    shortName: 'Benedito Dias Advocacia',
+    officeName: 'Benedito R. Dias',
+    shortName: 'Benedito Dias',
     professionalName: 'Benedito Ribeiro Dias',
     oab: 'OAB/SP 544.279',
     logo: '/LogoPng06.png', 
@@ -16,7 +16,7 @@ export const siteConfig = reactive({
   },
 
   theme: {
-    primary: '#0B1F3F',
+    primary: '#92725D',
     primaryDark: '#050E1F',
     secondary: '#2F7FD8',
     accent: '#C9CED6',
